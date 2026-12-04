@@ -1,35 +1,24 @@
-# Research Digest — 01 December 2026
+# Research Digest — 04 December 2026
 
-**Papers found:** 3
+**Papers found:** 2
 
 ---
 
-## CrossRef → Communications of the ACM (1)
-
-### 1. Asleep at the Keyboard? Assessing the Security of GitHub Copilot’s Code Contributions
-**Authors:** Hammond Pearce, Baleegh Ahmad, Benjamin Tan, Brendan Dolan-Gavitt, Ramesh Karri
-**Year:** 2025
-
-> There is burgeoning interest in designing AI-based systems to assist humans in designing computing systems, including tools that automatically generate computer code. The most notable of these comes in the form of the first self-described “AI pair programmer,” GitHub Copilot, which is a language model trained over open-source GitHub code. However, code often contains bugs—and so, given the vast quantity of unvetted code that Copilot has processed, it is certain that the language model will have …
-
-🔗 https://doi.org/10.1145/3610721
-
 ## Google Scholar (2)
 
-### 1. Vibe Coding: A New Paradigm in Software Development
-**Authors:** I ABDUOLIMOV, M PIRNAZAROV
-**Venue:** I ABDUOLIMOV, M PIRNAZAROV - Journal of Global Scientific …, 2026 - worldjournal.uz
+### 1. Knowing when to continue: Step-boundary continuation estimation for LLM quality control
+**Authors:** Y Liu, J Tang, X Li, Q Yang, Z Li, J Liu, Y Wen
+**Venue:** Y Liu, J Tang, X Li, Q Yang, Z Li, J Liu, Y Wen - Pattern Recognition, 2026 - Elsevier
 **Year:** 2026
 
-> 2 days ago - … skills are significant predictors of vibe coding performance. … within a developer-controlled process; vibe coding … of behavior; agentic coding delegates sequences of …
+> 2 days ago - … -choice QA, and code generation with executable tests. … ANoM, without online rollout verification. At operating points … ThinkPRM generates a verification CoT for each …
 
-🔗 https://worldjournal.uz/index.php/jgsi/article/view/61
+🔗 https://www.sciencedirect.com/science/article/pii/S0031320326023848
 
-### 2. Automating Value Creation in Construction: CBIM Business Models for Sustainable Construction
-**Authors:** T Odubiyi, O Akinradewo, M Hafez, BWN Voon
-**Venue:** T Odubiyi, O Akinradewo, M Hafez, BWN Voon… - Sustainability, 2026 - mdpi.com
-**Year:** 2026
+### 2. Artificial Intelligence and Extended Reality in Clinical Anesthesia: A Scoping Review of Empirical Evidence and Applications
+**Authors:** X He, Z Jiang, L Zhou, J Wang
+**Venue:** X He, Z Jiang, L Zhou, J Wang - Health Data Science - spj.science.org
 
-> 3 days ago - … and coding consistency, ATLAS.ti 9 software was utilised … GenAI was used as a visualisation tool to refine these … -enabled governance through platform-controlled …
+> 2 days ago - … We anticipate that LLM technology will achieve … impact on reducing cognitive load, improving monitoring … costs for hardware and software development are prohibitive for …
 
-🔗 https://www.mdpi.com/2071-1050/18/23/12144
+🔗 https://spj.science.org/doi/abs/10.34133/hds.0484

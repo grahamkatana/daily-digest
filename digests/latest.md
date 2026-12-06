@@ -1,4 +1,4 @@
-# Research Digest — 04 December 2026
+# Research Digest — 06 December 2026
 
 **Papers found:** 2
 
@@ -6,19 +6,20 @@
 
 ## Google Scholar (2)
 
-### 1. Knowing when to continue: Step-boundary continuation estimation for LLM quality control
-**Authors:** Y Liu, J Tang, X Li, Q Yang, Z Li, J Liu, Y Wen
-**Venue:** Y Liu, J Tang, X Li, Q Yang, Z Li, J Liu, Y Wen - Pattern Recognition, 2026 - Elsevier
+### 1. Beyond professional despair: fostering graduating teachers' economic agency through AI-driven algorithmic entrepreneurship
+**Authors:** H Talebzadeh
+**Venue:** H Talebzadeh - Quality & Quantity, 2026 - Springer
 **Year:** 2026
 
-> 2 days ago - … -choice QA, and code generation with executable tests. … ANoM, without online rollout verification. At operating points … ThinkPRM generates a verification CoT for each …
+> 1 day ago - … often restrict GenAI to a mere content-generation tool—… resource allocation, risk management, and long-term … by executing an independent parallel coding process with an …
 
-🔗 https://www.sciencedirect.com/science/article/pii/S0031320326023848
+🔗 https://link.springer.com/article/10.1007/s11135-026-03277-w
 
-### 2. Artificial Intelligence and Extended Reality in Clinical Anesthesia: A Scoping Review of Empirical Evidence and Applications
-**Authors:** X He, Z Jiang, L Zhou, J Wang
-**Venue:** X He, Z Jiang, L Zhou, J Wang - Health Data Science - spj.science.org
+### 2. Navigating the generative AI adoption dilemma: A data ecosystem perspective
+**Authors:** R Toorajipour, H Perozzo, A Ravarini, B Eaton
+**Venue:** R Toorajipour, H Perozzo, A Ravarini, B Eaton… - Electronic Markets, 2026 - Springer
+**Year:** 2026
 
-> 2 days ago - … We anticipate that LLM technology will achieve … impact on reducing cognitive load, improving monitoring … costs for hardware and software development are prohibitive for …
+> 1 day ago - … and governed by the firm, as Internal GenAI chatbots. … both their strategic value and their governance challenge. … line-by-line coding to identify empirical instances related …
 
-🔗 https://spj.science.org/doi/abs/10.34133/hds.0484
+🔗 https://link.springer.com/article/10.1007/s12525-026-00956-2
